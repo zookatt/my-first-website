@@ -1,0 +1,17 @@
+* {
+  margin: 0;
+  background-color: blue;
+}
+
+h1 {
+  color: red;
+  font-size: 3em;
+  padding: 10 0px 10 0px;
+}
+body {
+  height: 50vh;
+  background-color: rgb(14, 14, 58);
+  border: 5px solid yellow;
+  margin: 20px;
+  padding: 40px;
+}
